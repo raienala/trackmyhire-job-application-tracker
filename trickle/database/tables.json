@@ -1,0 +1,317 @@
+[
+  {
+    "name": "users",
+    "fields": [
+      {
+        "name": "FullName",
+        "type": "text",
+        "description": "User's full name",
+        "options": null
+      },
+      {
+        "name": "Email",
+        "type": "text",
+        "description": "User's email address",
+        "options": null
+      },
+      {
+        "name": "Password",
+        "type": "text",
+        "description": "User's password (hashed)",
+        "options": null
+      },
+      {
+        "name": "Plan",
+        "type": "text",
+        "description": "User's subscription plan (Free or Pro)",
+        "options": [
+          "Free",
+          "Pro"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "job_applications",
+    "fields": [
+      {
+        "name": "Company",
+        "type": "text",
+        "description": "Company name",
+        "options": null
+      },
+      {
+        "name": "JobTitle",
+        "type": "text",
+        "description": "Job position title",
+        "options": null
+      },
+      {
+        "name": "Status",
+        "type": "text",
+        "description": "Application status",
+        "options": [
+          "Saved",
+          "Applied",
+          "Under Review",
+          "Interview Scheduled",
+          "Final Round",
+          "Offer Received",
+          "Rejected",
+          "Archived"
+        ]
+      },
+      {
+        "name": "DateApplied",
+        "type": "datetime",
+        "description": "Date application was submitted",
+        "options": null
+      },
+      {
+        "name": "Location",
+        "type": "text",
+        "description": "Job location",
+        "options": null
+      },
+      {
+        "name": "Salary",
+        "type": "text",
+        "description": "Salary range",
+        "options": null
+      },
+      {
+        "name": "JobType",
+        "type": "text",
+        "description": "Employment type",
+        "options": [
+          "Full-time",
+          "Part-time",
+          "Contract",
+          "Internship"
+        ]
+      },
+      {
+        "name": "Notes",
+        "type": "rich_text",
+        "description": "Additional notes about the application",
+        "options": null
+      },
+      {
+        "name": "JobURL",
+        "type": "text",
+        "description": "Link to job posting",
+        "options": null
+      },
+      {
+        "name": "FollowUpDate",
+        "type": "datetime",
+        "description": "Next follow-up date",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "resumes",
+    "fields": [
+      {
+        "name": "FileName",
+        "type": "text",
+        "description": "Resume file name",
+        "options": null
+      },
+      {
+        "name": "FileURL",
+        "type": "text",
+        "description": "Resume file URL",
+        "options": null
+      },
+      {
+        "name": "RoleType",
+        "type": "text",
+        "description": "Target role type for this resume",
+        "options": null
+      },
+      {
+        "name": "ATSScore",
+        "type": "number",
+        "description": "ATS compatibility score (0-100)",
+        "options": null
+      },
+      {
+        "name": "AIFeedback",
+        "type": "rich_text",
+        "description": "AI-generated feedback and suggestions",
+        "options": null
+      },
+      {
+        "name": "UploadDate",
+        "type": "datetime",
+        "description": "Date resume was uploaded",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "interviews",
+    "fields": [
+      {
+        "name": "Company",
+        "type": "text",
+        "description": "Company name",
+        "options": null
+      },
+      {
+        "name": "JobTitle",
+        "type": "text",
+        "description": "Job position",
+        "options": null
+      },
+      {
+        "name": "InterviewDate",
+        "type": "datetime",
+        "description": "Interview date and time",
+        "options": null
+      },
+      {
+        "name": "InterviewType",
+        "type": "text",
+        "description": "Type of interview",
+        "options": [
+          "Phone Screen",
+          "Video Call",
+          "On-site",
+          "Technical",
+          "Behavioral",
+          "Case Study",
+          "Final Round"
+        ]
+      },
+      {
+        "name": "InterviewRound",
+        "type": "text",
+        "description": "Interview round number",
+        "options": null
+      },
+      {
+        "name": "Interviewer",
+        "type": "text",
+        "description": "Interviewer name/role",
+        "options": null
+      },
+      {
+        "name": "Notes",
+        "type": "rich_text",
+        "description": "Interview notes",
+        "options": null
+      },
+      {
+        "name": "Result",
+        "type": "text",
+        "description": "Interview outcome",
+        "options": [
+          "Pending",
+          "Passed",
+          "Failed",
+          "Waitlisted"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "follow_ups",
+    "fields": [
+      {
+        "name": "Company",
+        "type": "text",
+        "description": "Company name",
+        "options": null
+      },
+      {
+        "name": "Task",
+        "type": "text",
+        "description": "Follow-up task description",
+        "options": null
+      },
+      {
+        "name": "DueDate",
+        "type": "datetime",
+        "description": "Follow-up due date",
+        "options": null
+      },
+      {
+        "name": "Priority",
+        "type": "text",
+        "description": "Task priority",
+        "options": [
+          "Low",
+          "Medium",
+          "High",
+          "Urgent"
+        ]
+      },
+      {
+        "name": "Status",
+        "type": "text",
+        "description": "Task status",
+        "options": [
+          "Pending",
+          "Completed",
+          "Overdue"
+        ]
+      },
+      {
+        "name": "Notes",
+        "type": "rich_text",
+        "description": "Additional notes",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "companies",
+    "fields": [
+      {
+        "name": "CompanyName",
+        "type": "text",
+        "description": "Company name",
+        "options": null
+      },
+      {
+        "name": "Industry",
+        "type": "text",
+        "description": "Company industry",
+        "options": null
+      },
+      {
+        "name": "CompanySize",
+        "type": "text",
+        "description": "Number of employees",
+        "options": null
+      },
+      {
+        "name": "Culture",
+        "type": "rich_text",
+        "description": "Company culture notes",
+        "options": null
+      },
+      {
+        "name": "InterviewProcess",
+        "type": "rich_text",
+        "description": "Interview process details",
+        "options": null
+      },
+      {
+        "name": "Benefits",
+        "type": "rich_text",
+        "description": "Benefits and perks",
+        "options": null
+      },
+      {
+        "name": "Notes",
+        "type": "rich_text",
+        "description": "Additional research notes",
+        "options": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackMyHire - Organize Your Job Search & Get Hired Smarter</title>
+    <meta name="description" content="The all-in-one job application tracker built for students and job seekers. Track applications, manage resumes, schedule interviews, and get hired smarter.">
+    <meta name="keywords" content="job tracker, application tracker, job search, resume manager, interview tracker, career tools">
+    
+    <meta property="og:title" content="TrackMyHire - Organize Your Job Search & Get Hired Smarter">
+    <meta property="og:description" content="The all-in-one job application tracker built for students and job seekers who are serious about getting hired.">
+    
+    <meta name="twitter:title" content="TrackMyHire - Organize Your Job Search & Get Hired Smarter">
+    <meta name="twitter:description" content="Track every opportunity. Get hired smarter with TrackMyHire.">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #FF6B9D;
+            --secondary-color: #A855F7;
+            --accent-color: #FDB022;
+            --success-color: #00D9FF;
+            --text-primary: #FFFFFF;
+            --text-secondary: #B4B4B4;
+            --bg-dark: #0D0221;
+            --bg-card: #1A0B2E;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply font-sans text-[var(--text-primary)] bg-[var(--bg-dark)];
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-bold;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-gradient-to-r from-[var(--primary-color)] to-[var(--secondary-color)] text-white rounded-lg font-semibold transition-all transform hover:scale-110 hover:shadow-2xl hover:shadow-pink-500/50;
+        }
+        
+        .btn-secondary {
+            @apply px-6 py-3 border-2 border-[var(--primary-color)] text-[var(--primary-color)] rounded-lg font-semibold hover:bg-[var(--primary-color)] hover:text-white transition-all transform hover:scale-105;
+        }
+        
+        .gradient-text {
+            @apply bg-gradient-to-r from-[var(--primary-color)] via-[var(--secondary-color)] to-[var(--success-color)] bg-clip-text text-transparent animate-pulse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(255, 107, 157, 0.5); }
+            50% { box-shadow: 0 0 40px rgba(168, 85, 247, 0.8); }
+        }
+
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .animate-glow {
+            animation: glow 2s ease-in-out infinite;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/Navigation.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/StatsBar.js"></script>
+    <script type="text/babel" src="components/Benefits.js"></script>
+    <script type="text/babel" src="components/Features.js"></script>
+    <script type="text/babel" src="components/Testimonials.js"></script>
+    <script type="text/babel" src="components/Pricing.js"></script>
+    <script type="text/babel" src="components/FAQ.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
